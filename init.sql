@@ -78,6 +78,7 @@ CREATE TABLE public.forum_posts (
 );
 
 
+
 --
 -- Data for Name: emptystack_accounts; Type: TABLE DATA; Schema: public; Owner: -
 --
